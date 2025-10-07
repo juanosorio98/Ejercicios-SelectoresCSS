@@ -1,0 +1,29 @@
+body {
+  background-color: bisque;
+}
+
+h1 {
+    text-align: center;
+    background-color: lightgoldenrodyellow;
+    text-shadow:  2px 2px 4px #000000;
+    font-family: 'Times New Roman', Times, serif;
+    color: darkblue;
+    margin-inline-end: auto;
+}
+
+h2 {
+  font-family: monospace;  
+  color: navy;
+  margin-left: 20px;
+  
+}
+
+div { 
+
+    box-shadow:  2px 5px 2px 5px #000000;
+    background-color: lightyellow;
+    font-family: cursive;
+    font-weight: bolder;
+
+    
+}

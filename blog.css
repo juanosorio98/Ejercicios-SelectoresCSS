@@ -1,0 +1,33 @@
+body{
+    background-color: rgb(206, 250, 223);
+}
+
+.enlace-enlace-principal:hover {
+    background-color: #17181a;
+
+}
+
+
+.a[href="twitter.com"] {
+color: hsl(229, 98%, 48%) ;
+}
+
+h1 + p {
+    font-size: 1.1em;
+}
+
+ul li:nth-child(even) { 
+background-color: #9babca;
+
+ }
+
+.palabra-clave {
+    color: brown;
+}
+
+/*
+.a[href="https://twitter.com/usuario"] {
+    color: hsl(229, 98%, 48%) ;
+}
+    */
+
